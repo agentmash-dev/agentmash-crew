@@ -261,7 +261,7 @@ Commit the result each time. Agent files stay as long as some team still uses th
 ## Development
 
 ```
-.claude-plugin/marketplace.json   the "agentmash" marketplace: the crew in ./plugin, the lab in ./lab
+.claude-plugin/marketplace.json   the "agentmash" marketplace: the crew in ./plugin, the lab in ./lab, agentmash from agentmash-dev/agentmash-cli
 plugin/                           the crew plugin: agents, skills, hook, evals, lint scripts
 lab/                              the lab plugin: ten science agents, lab-protocol, run-lab, lint scripts
 templates/team-skill.md           the per-team skill template
